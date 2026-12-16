@@ -12,3 +12,6 @@ The Inclusive Digital Library Management System is a software application design
 4. Rahel manaye-4921/17
 5. Selwa endris-0588/17
 6. Selamawit tiumelsan-0584/17
+## Use Case Diagram
+
+![IDLMS Use Case Diagram](docs/inclusive%20digital%20library%20management%20system%20use%20case%20diagram.png)
